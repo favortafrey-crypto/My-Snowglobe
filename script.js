@@ -21,9 +21,12 @@ const messages = [
     "you are someone's favourite person to sit next to.",
     "the thing you are building counts, even half finished.",
     "you are allowed to be a beginner for as long as you need.",
-    "someone is going to love what you make with this.",
+    "someone is going to love what you make.",
+    "there is no such thing as an unshakable person, there are just people who rise up so high you forget the fell.",
     "hot chocolate tastes better after a hard day. you've earned one.",
-    "you ask good questions. that is the whole skill."
+    "when life gets blurry adjust your focus.",
+    "it's okay to cry, just don't forget to sit back up and keep pushing forward.",
+    "you are not the only one feeling stuck and inadequate, its the price of being brillliant."
 ];
 
 
