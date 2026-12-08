@@ -1,0 +1,216 @@
+/* CUSTOM FONT */
+@font-face {
+    font-family: "SnowFont";
+    src: url("snow.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* GENERAL PAGE STYLING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #162d4f;
+    background: linear-gradient(
+        135deg,
+        #b9c2e8,
+        #d1c9ee,
+        #e1dcf5
+    );
+    font-family: "SnowFont", Georgia, serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* SNOWFALL CANVAS */
+#snow-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* HEADER */
+.hero {
+    padding: 3rem 1rem 1rem;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    color: #235fd4;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    color: #df5034;
+    font-size: 1.2rem;
+}
+
+/* MAIN SECTION */
+main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 0 1rem 4rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* GLOBE CARD */
+.globe-card {
+    background: #fdf7e8;
+    border: 2px solid #235fd4;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+/* SNOWGLOBE */
+.globe {
+    width: 16rem;
+    height: 16rem;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffffff,
+        #cfe6ff 65%,
+        #9dc4ef
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: transform 300ms ease;
+}
+
+.scene {
+    width: 78%;
+}
+
+/* MESSAGE */
+#message {
+    font-style: italic;
+    font-size: 1.2rem;
+    text-align: center;
+    line-height: 1.6;
+    min-height: 2rem;
+}
+
+/* BUTTONS */
+button {
+    font-family: inherit;
+    font-size: 1.1rem;
+    color: #ffffff;
+    background: #a43835;
+    border: none;
+    padding: 0.85rem 1.7rem;
+    cursor: pointer;
+    transition:
+        background 150ms ease,
+        transform 150ms ease;
+}
+
+button:hover {
+    background: #df5034;
+    transform: scale(1.05);
+}
+
+button:focus-visible {
+    outline: 3px solid #235fd4;
+    outline-offset: 4px;
+}
+
+/* SOUND BUTTON */
+.sound-button {
+    background: #235fd4;
+    font-size: 0.95rem;
+    padding: 0.7rem 1.3rem;
+}
+
+.sound-button:hover {
+    background: #17449e;
+}
+
+/* SHAKE ANIMATION */
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0) rotate(0deg);
+    }
+
+    20% {
+        transform: translateX(-0.6rem) rotate(-4deg);
+    }
+
+    40% {
+        transform: translateX(0.6rem) rotate(4deg);
+    }
+
+    60% {
+        transform: translateX(-0.4rem) rotate(-2deg);
+    }
+
+    80% {
+        transform: translateX(0.4rem) rotate(2deg);
+    }
+}
+
+.globe.shaking {
+    animation: shake 600ms ease;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #162d4f;
+    font-size: 1.1rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+    .hero {
+        padding-top: 2rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .globe-card {
+        padding: 2rem 1rem;
+    }
+
+    .globe {
+        width: 13rem;
+        height: 13rem;
+    }
+
+    #message {
+        font-size: 1rem;
+    }
+
+}
+
+h1,
+.tagline,
+#message,
+button,
+footer {
+    font-weight: bold;
+    -webkit-text-stroke: 0.35px currentColor;
+    text-shadow: 0.3px 0.3px 0.5px currentColor;
+}

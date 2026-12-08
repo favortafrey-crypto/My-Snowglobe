@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my snowglobe</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Snow animation -->
+    <canvas id="snow-canvas"></canvas>
+
+    <header class="hero">
+        <h1>my snowglobe</h1>
+        <p class="tagline">shake it for a little winter kindness</p>
+    </header>
+
+    <main>
+        <section class="globe-card">
+
+            <div class="globe" id="globe">
+                <img class="scene" src="snowglobe.png" alt="a snowglobe" />
+            </div>
+
+            <button id="shake">shake the globe</button>
+
+            <p class="message" id="message">
+                press the button and see what settles
+            </p>
+
+            <button id="sound-toggle" class="sound-button">
+                ♫ turn sound on
+            </button>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>made by me, in the snow</p>
+    </footer>
+
+    <!-- Background music -->
+    <audio id="winter-music" loop>
+        <source src="winter.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
